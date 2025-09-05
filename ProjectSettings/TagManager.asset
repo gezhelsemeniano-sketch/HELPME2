@@ -2,8 +2,12 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - NextLevel
+  - PreviousLevel
+  - Obstacle
+  - Woah
   layers:
   - Default
   - TransparentFX
@@ -14,9 +18,9 @@ TagManager:
   - 
   - 
   - 
-  - 
-  - 
-  - 
+  - Ground
+  - Climbing
+  - Obstacle
   - 
   - 
   - 
@@ -41,3 +45,23 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 433876783
+    locked: 0
+  - name: Portal
+    uniqueID: 3988254285
+    locked: 0
+  - name: Climbing
+    uniqueID: 2173173519
+    locked: 0
+  - name: Door
+    uniqueID: 4064678955
+    locked: 0
+  - name: Player
+    uniqueID: 1148647191
+    locked: 0
+  - name: Foreground
+    uniqueID: 1257007119
+    locked: 0
+  m_RenderingLayers:
+  - Default
