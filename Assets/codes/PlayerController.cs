@@ -13,7 +13,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float runSpeed = 5f; //running speed of player in SerializeField
     [SerializeField] float jumpSpeed = 7f; //JumpingSpeed or STRENGTH of player in SerializeField
     [SerializeField] float climbingSpeed = 30f; //climbing speed of player in SerializeField
-    [SerializeField] private Animator Arrow1;
+    [SerializeField] private Animator Arrow;
     [SerializeField] private Animator Arrow2;
 
     Rigidbody2D myRigidBody2D; //The body of the player
@@ -38,6 +38,7 @@ public class PlayerController : MonoBehaviour
         Jump();
         Climb();
         Respawn();
+        ArrowTrigger();
     }
     private void Climb() //method for climbing
     {
@@ -103,13 +104,19 @@ public class PlayerController : MonoBehaviour
             transform.position = spawnPoint.position;
         }
     }
+    private void ArrowTrigger()
+    {
+        if (myBoxCollider2D.IsTouchingLayers(LayerMask.GetMask("TriggerTiles")))
+        {
+            Arrow.SetTrigger("Triggered");
+        }
+        if (myBoxCollider2D.IsTouchingLayers(LayerMask.GetMask("TriggerTiles2")))
+        {
+            Arrow2.SetTrigger("Triggered");
+        }
+    }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Woah"))
-        {
-            Arrow1.SetTrigger("Obstacle");
-        }
-
         Vector2 respawnPoint;
         if (collision.transform.CompareTag("NextLevel"))
         {

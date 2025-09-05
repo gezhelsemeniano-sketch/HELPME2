@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{071F99F5-2EC5-88A1-8A3A-41AE72BE0247}|Assembly-CSharp.csproj|d:\\download\\unity project\\magic game cube - copy - copy\\assets\\codes\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{071F99F5-2EC5-88A1-8A3A-41AE72BE0247}|Assembly-CSharp.csproj|D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\assets\\codes\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{071F99F5-2EC5-88A1-8A3A-41AE72BE0247}|Assembly-CSharp.csproj|solutionrelative:assets\\codes\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|d:\\download\\unity project\\magic game cube - copy - copy\\assets\\codes\\obstacles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\codes\\obstacles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{071F99F5-2EC5-88A1-8A3A-41AE72BE0247}|Assembly-CSharp.csproj|D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\assets\\codes\\portals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,31 +26,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "Obstacles.cs",
+              "DocumentMoniker": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Assets\\codes\\Obstacles.cs",
+              "RelativeDocumentMoniker": "Assets\\codes\\Obstacles.cs",
+              "ToolTip": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Assets\\codes\\Obstacles.cs",
+              "RelativeToolTip": "Assets\\codes\\Obstacles.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:45:50.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "GridEditorUtility.cs",
               "DocumentMoniker": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Library\\PackageCache\\com.unity.2d.tilemap@089d78c497f7\\Editor\\GridEditorUtility.cs",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.2d.tilemap@089d78c497f7\\Editor\\GridEditorUtility.cs",
               "ToolTip": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Library\\PackageCache\\com.unity.2d.tilemap@089d78c497f7\\Editor\\GridEditorUtility.cs",
               "RelativeToolTip": "Library\\PackageCache\\com.unity.2d.tilemap@089d78c497f7\\Editor\\GridEditorUtility.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAABMAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACMAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:00:37.578Z"
+              "WhenOpened": "2025-09-04T18:00:37.578Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Portals.cs",
               "DocumentMoniker": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Assets\\codes\\Portals.cs",
               "RelativeDocumentMoniker": "Assets\\codes\\Portals.cs",
               "ToolTip": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Assets\\codes\\Portals.cs",
               "RelativeToolTip": "Assets\\codes\\Portals.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-03T05:32:35.573Z"
+              "WhenOpened": "2025-09-03T05:32:35.573Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -56,7 +75,7 @@
               "RelativeDocumentMoniker": "Assets\\codes\\PlayerController.cs",
               "ToolTip": "D:\\DOWNLOAD\\UNITY PROJECT\\magic game cube - Copy - Copy\\Assets\\codes\\PlayerController.cs",
               "RelativeToolTip": "Assets\\codes\\PlayerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAmwG8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-13T05:27:16.219Z",
               "EditorCaption": ""
